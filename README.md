@@ -20,6 +20,24 @@ System Monitor application for the [Emacs Application Framework](https://github.
 | :--------     | :------                                                            |
 | python-psutil | Retrieving information on running processes and system utilization |
 
+### Build the frontend
+
+Use npm with Node.js 20.x (20.19+), 22.x (22.13+) or 24 and later.
+EAF's installer runs the build automatically. To build locally, run
+
+```sh
+npm ci
+npm run lint
+npm run build
+```
+
+The generated `dist/index.html` uses a deferred classic script because EAF
+loads local files through Qt WebEngine. Run `npm run serve` for development.
+CPU, memory and process data come from EAF's Python buffer.
+
+ApexCharts and its Vue wrapper are pinned to their last MIT releases
+(4.7.0 and 1.8.0). Check the package licenses before updating either pin.
+
 ### The keybinding of EAF System Monitor.
 
 | Key   | Event   |

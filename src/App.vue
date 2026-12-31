@@ -1,5 +1,5 @@
 <template>
-  <div id="app">
+  <div class="monitor">
     <Panel class="panel"/>
     <Processlist class="processlist"/>
   </div>
@@ -27,7 +27,7 @@
 </script>
 
 <style>
- #app {
+ .monitor {
    display: flex;
    flex-direction: row;
    align-items: center;
@@ -38,7 +38,7 @@
    position: relative;
  }
 
- html, body {
+ html, body, #app {
    width: 100%;
    height: 100%;
    margin: 0;

@@ -6,7 +6,7 @@
       class="item"
       v-for="item in processInfos"
       @click="selectProcess(item)"
-      :key="item.path"
+      :key="item.pid"
       :style="{ 'background': itemBackgroundColor(item), 'color': itemForegroundColor(item) }">
       <div class="item-cpu">
         {{ item.cpu_percent }}%
